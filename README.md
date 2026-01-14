@@ -1,4 +1,4 @@
-# 🚀 AI Investment Research Agent - Full Stack ML Platform
+# 🚀 AI Investment Research - InvestiAgent - Full-Stack Platform
 
 <div align="center">
 
